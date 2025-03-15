@@ -4,25 +4,25 @@ This page documents the structure of the project and the key concepts covered in
 
 **[/python-course/](https://github.com/douglasyabuki/python_course)**  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson001](https://github.com/douglasyabuki/python_course/tree/master/lesson001) - Comments and DocStrings  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson002](https://github.com/douglasyabuki/python_course/tree/master/lesson002) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson003](https://github.com/douglasyabuki/python_course/tree/master/lesson003) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson004](https://github.com/douglasyabuki/python_course/tree/master/lesson004) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson005](https://github.com/douglasyabuki/python_course/tree/master/lesson005) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson006](https://github.com/douglasyabuki/python_course/tree/master/lesson006) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson007](https://github.com/douglasyabuki/python_course/tree/master/lesson007) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson008](https://github.com/douglasyabuki/python_course/tree/master/lesson008) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson009](https://github.com/douglasyabuki/python_course/tree/master/lesson009) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson010](https://github.com/douglasyabuki/python_course/tree/master/lesson010) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson011](https://github.com/douglasyabuki/python_course/tree/master/lesson011) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson012](https://github.com/douglasyabuki/python_course/tree/master/lesson012) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson013](https://github.com/douglasyabuki/python_course/tree/master/lesson013) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson014](https://github.com/douglasyabuki/python_course/tree/master/lesson014) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson015](https://github.com/douglasyabuki/python_course/tree/master/lesson015) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson016](https://github.com/douglasyabuki/python_course/tree/master/lesson016) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson017](https://github.com/douglasyabuki/python_course/tree/master/lesson017) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson018](https://github.com/douglasyabuki/python_course/tree/master/lesson018) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson019](https://github.com/douglasyabuki/python_course/tree/master/lesson019) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson020](https://github.com/douglasyabuki/python_course/tree/master/lesson020) - No description available  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson002](https://github.com/douglasyabuki/python_course/tree/master/lesson002) - Print Function - Arguments & Linebreak  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson003](https://github.com/douglasyabuki/python_course/tree/master/lesson003) - Type String  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson004](https://github.com/douglasyabuki/python_course/tree/master/lesson004) - Types Int & Float  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson005](https://github.com/douglasyabuki/python_course/tree/master/lesson005) - Type Boolean  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson006](https://github.com/douglasyabuki/python_course/tree/master/lesson006) - Type Conversion & Coercion  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson007](https://github.com/douglasyabuki/python_course/tree/master/lesson007) - Variables  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson008](https://github.com/douglasyabuki/python_course/tree/master/lesson008) - Variables - Exercise  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson009](https://github.com/douglasyabuki/python_course/tree/master/lesson009) - Math Operators  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson010](https://github.com/douglasyabuki/python_course/tree/master/lesson010) - Math Operators - Concat(+) & Repetition(*)  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson011](https://github.com/douglasyabuki/python_course/tree/master/lesson011) - Math Operators - Precendence  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson012](https://github.com/douglasyabuki/python_course/tree/master/lesson012) - Math Operators - Exercise - BMI  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson013](https://github.com/douglasyabuki/python_course/tree/master/lesson013) - Strings Formatting - F Strings Introduction  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson014](https://github.com/douglasyabuki/python_course/tree/master/lesson014) - Strings Formatting - Format Method  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson015](https://github.com/douglasyabuki/python_course/tree/master/lesson015) - Input Method  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson016](https://github.com/douglasyabuki/python_course/tree/master/lesson016) - Conditionals - if / elif / else  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson017](https://github.com/douglasyabuki/python_course/tree/master/lesson017) - Conditionals - Understanding Interpretor Flow  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson018](https://github.com/douglasyabuki/python_course/tree/master/lesson018) - VSCode - Debugging  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson019](https://github.com/douglasyabuki/python_course/tree/master/lesson019) - Relational Operators  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson020](https://github.com/douglasyabuki/python_course/tree/master/lesson020) - Relational Operators - Exercise  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson021](https://github.com/douglasyabuki/python_course/tree/master/lesson021) - No description available  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson022](https://github.com/douglasyabuki/python_course/tree/master/lesson022) - No description available  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson023](https://github.com/douglasyabuki/python_course/tree/master/lesson023) - No description available  
