@@ -3,7 +3,7 @@
 This page documents the structure of the project and the key concepts covered in each lesson.
 
 **[/python-course/](https://github.com/douglasyabuki/python_course)**  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson001](https://github.com/douglasyabuki/python_course/tree/master/lesson001) - No description available  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson001](https://github.com/douglasyabuki/python_course/tree/master/lesson001) - Comments and DocStrings  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson002](https://github.com/douglasyabuki/python_course/tree/master/lesson002) - No description available  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson003](https://github.com/douglasyabuki/python_course/tree/master/lesson003) - No description available  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson004](https://github.com/douglasyabuki/python_course/tree/master/lesson004) - No description available  
