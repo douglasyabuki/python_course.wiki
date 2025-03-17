@@ -118,4 +118,4 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson113](https://github.com/douglasyabuki/python_course/tree/master/lesson113) - Reduce - Reduces an iterable into a single value  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson114](https://github.com/douglasyabuki/python_course/tree/master/lesson114) - Recursive Functions & Recursions  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson115](https://github.com/douglasyabuki/python_course/tree/master/lesson115) - Virtual Environments - venv  
-&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson116](https://github.com/douglasyabuki/python_course/tree/master/lesson116) -   
+&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson116](https://github.com/douglasyabuki/python_course/tree/master/lesson116) - Removing, Renaming & Moving Files  
