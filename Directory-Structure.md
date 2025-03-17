@@ -23,16 +23,16 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson018](https://github.com/douglasyabuki/python_course/tree/master/lesson018) - VSCode - Debugging  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson019](https://github.com/douglasyabuki/python_course/tree/master/lesson019) - Relational Operators  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson020](https://github.com/douglasyabuki/python_course/tree/master/lesson020) - Relational Operators - Exercise  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson021](https://github.com/douglasyabuki/python_course/tree/master/lesson021) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson022](https://github.com/douglasyabuki/python_course/tree/master/lesson022) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson023](https://github.com/douglasyabuki/python_course/tree/master/lesson023) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson024](https://github.com/douglasyabuki/python_course/tree/master/lesson024) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson025](https://github.com/douglasyabuki/python_course/tree/master/lesson025) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson026](https://github.com/douglasyabuki/python_course/tree/master/lesson026) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson027](https://github.com/douglasyabuki/python_course/tree/master/lesson027) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson028](https://github.com/douglasyabuki/python_course/tree/master/lesson028) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson029](https://github.com/douglasyabuki/python_course/tree/master/lesson029) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson030](https://github.com/douglasyabuki/python_course/tree/master/lesson030) - No description available  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson021](https://github.com/douglasyabuki/python_course/tree/master/lesson021) - Logical Operator - and  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson022](https://github.com/douglasyabuki/python_course/tree/master/lesson022) - Logical Operator - or  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson023](https://github.com/douglasyabuki/python_course/tree/master/lesson023) - Logical Operator - not  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson024](https://github.com/douglasyabuki/python_course/tree/master/lesson024) - Logical Operators - in & not in  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson025](https://github.com/douglasyabuki/python_course/tree/master/lesson025) - String Interpolation  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson026](https://github.com/douglasyabuki/python_course/tree/master/lesson026) - String Formatting - F-strings  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson027](https://github.com/douglasyabuki/python_course/tree/master/lesson027) - String Slicing  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson028](https://github.com/douglasyabuki/python_course/tree/master/lesson028) - String - Exercise  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson029](https://github.com/douglasyabuki/python_course/tree/master/lesson029) - Try & Except - Introduction  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson030](https://github.com/douglasyabuki/python_course/tree/master/lesson030) - Constants, Variables & Code Complexity  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson031](https://github.com/douglasyabuki/python_course/tree/master/lesson031) - No description available  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson032](https://github.com/douglasyabuki/python_course/tree/master/lesson032) - No description available  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson033](https://github.com/douglasyabuki/python_course/tree/master/lesson033) - No description available  
