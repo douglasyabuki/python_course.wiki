@@ -33,16 +33,16 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson028](https://github.com/douglasyabuki/python_course/tree/master/lesson028) - String - Exercise  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson029](https://github.com/douglasyabuki/python_course/tree/master/lesson029) - Try & Except - Introduction  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson030](https://github.com/douglasyabuki/python_course/tree/master/lesson030) - Constants, Variables & Code Complexity  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson031](https://github.com/douglasyabuki/python_course/tree/master/lesson031) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson032](https://github.com/douglasyabuki/python_course/tree/master/lesson032) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson033](https://github.com/douglasyabuki/python_course/tree/master/lesson033) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson034](https://github.com/douglasyabuki/python_course/tree/master/lesson034) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson035](https://github.com/douglasyabuki/python_course/tree/master/lesson035) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson036](https://github.com/douglasyabuki/python_course/tree/master/lesson036) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson037](https://github.com/douglasyabuki/python_course/tree/master/lesson037) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson038](https://github.com/douglasyabuki/python_course/tree/master/lesson038) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson039](https://github.com/douglasyabuki/python_course/tree/master/lesson039) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson040](https://github.com/douglasyabuki/python_course/tree/master/lesson040) - No description available  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson031](https://github.com/douglasyabuki/python_course/tree/master/lesson031) - Flags - is, is not & None  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson032](https://github.com/douglasyabuki/python_course/tree/master/lesson032) - Exercises  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson033](https://github.com/douglasyabuki/python_course/tree/master/lesson033) - Built-in Types  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson034](https://github.com/douglasyabuki/python_course/tree/master/lesson034) - While & Break  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson035](https://github.com/douglasyabuki/python_course/tree/master/lesson035) - While & Condition  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson036](https://github.com/douglasyabuki/python_course/tree/master/lesson036) - Assignment Operators  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson037](https://github.com/douglasyabuki/python_course/tree/master/lesson037) - While & Continue  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson038](https://github.com/douglasyabuki/python_course/tree/master/lesson038) - While & While  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson039](https://github.com/douglasyabuki/python_course/tree/master/lesson039) - While - Exercise  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson040](https://github.com/douglasyabuki/python_course/tree/master/lesson040) - Calculator Exercise  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson041](https://github.com/douglasyabuki/python_course/tree/master/lesson041) - No description available  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson042](https://github.com/douglasyabuki/python_course/tree/master/lesson042) - No description available  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson043](https://github.com/douglasyabuki/python_course/tree/master/lesson043) - No description available  
