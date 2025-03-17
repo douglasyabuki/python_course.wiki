@@ -83,22 +83,22 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson078](https://github.com/douglasyabuki/python_course/tree/master/lesson078) - Type Set  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson079](https://github.com/douglasyabuki/python_course/tree/master/lesson079) - Type Set - Example  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson080](https://github.com/douglasyabuki/python_course/tree/master/lesson080) - Functions - Exercise - First Duplicate Number  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson081](https://github.com/douglasyabuki/python_course/tree/master/lesson081) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson082](https://github.com/douglasyabuki/python_course/tree/master/lesson082) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson083](https://github.com/douglasyabuki/python_course/tree/master/lesson083) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson084](https://github.com/douglasyabuki/python_course/tree/master/lesson084) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson085](https://github.com/douglasyabuki/python_course/tree/master/lesson085) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson086](https://github.com/douglasyabuki/python_course/tree/master/lesson086) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson087](https://github.com/douglasyabuki/python_course/tree/master/lesson087) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson088](https://github.com/douglasyabuki/python_course/tree/master/lesson088) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson089](https://github.com/douglasyabuki/python_course/tree/master/lesson089) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson090](https://github.com/douglasyabuki/python_course/tree/master/lesson090) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson091](https://github.com/douglasyabuki/python_course/tree/master/lesson091) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson092](https://github.com/douglasyabuki/python_course/tree/master/lesson092) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson093](https://github.com/douglasyabuki/python_course/tree/master/lesson093) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson094](https://github.com/douglasyabuki/python_course/tree/master/lesson094) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson095](https://github.com/douglasyabuki/python_course/tree/master/lesson095) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson096](https://github.com/douglasyabuki/python_course/tree/master/lesson096) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson097](https://github.com/douglasyabuki/python_course/tree/master/lesson097) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson098](https://github.com/douglasyabuki/python_course/tree/master/lesson098) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson099](https://github.com/douglasyabuki/python_course/tree/master/lesson099) - No description available  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson081](https://github.com/douglasyabuki/python_course/tree/master/lesson081) - Lambda Function Introduction  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson082](https://github.com/douglasyabuki/python_course/tree/master/lesson082) - Complex Lambda Functions  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson083](https://github.com/douglasyabuki/python_course/tree/master/lesson083) - Packing & Unpacking Dictionaries  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson084](https://github.com/douglasyabuki/python_course/tree/master/lesson084) - List Comprehention Introduction  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson085](https://github.com/douglasyabuki/python_course/tree/master/lesson085) - Nested List Comprehention  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson086](https://github.com/douglasyabuki/python_course/tree/master/lesson086) - Dictionary & Set Comprehention  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson087](https://github.com/douglasyabuki/python_course/tree/master/lesson087) - Is Instance  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson088](https://github.com/douglasyabuki/python_course/tree/master/lesson088) - Truthy / Falsy & Mutable / Immutable  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson089](https://github.com/douglasyabuki/python_course/tree/master/lesson089) - Dir & Hasattr & Getattr  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson090](https://github.com/douglasyabuki/python_course/tree/master/lesson090) - Generator Expression, Iterables & Iterators  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson091](https://github.com/douglasyabuki/python_course/tree/master/lesson091) - Generator Functions Introduction  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson092](https://github.com/douglasyabuki/python_course/tree/master/lesson092) - Generator Functions - Yield From  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson093](https://github.com/douglasyabuki/python_course/tree/master/lesson093) - Try & Except - Exceptions treatment  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson094](https://github.com/douglasyabuki/python_course/tree/master/lesson094) - Try, Except, Else & Finally + Built-in Exceptions  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson095](https://github.com/douglasyabuki/python_course/tree/master/lesson095) - Raise - Raising Exceptions (errors)  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson096](https://github.com/douglasyabuki/python_course/tree/master/lesson096) - Modules - Import, from, as & *  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson097](https://github.com/douglasyabuki/python_course/tree/master/lesson097) - Modules - Modularization (custom modules & sys.path)  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson098](https://github.com/douglasyabuki/python_course/tree/master/lesson098) - Modules - Reloading modules, importlib & singleton  
+&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson099](https://github.com/douglasyabuki/python_course/tree/master/lesson099) - Modules - Avoiding Confusion  
