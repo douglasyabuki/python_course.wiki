@@ -63,26 +63,26 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson058](https://github.com/douglasyabuki/python_course/tree/master/lesson058) - Python Interpreter Details  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson059](https://github.com/douglasyabuki/python_course/tree/master/lesson059) - Unpacking in Methods & Functions calls  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson060](https://github.com/douglasyabuki/python_course/tree/master/lesson060) - Ternary Operator  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson061](https://github.com/douglasyabuki/python_course/tree/master/lesson061) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson062](https://github.com/douglasyabuki/python_course/tree/master/lesson062) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson063](https://github.com/douglasyabuki/python_course/tree/master/lesson063) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson064](https://github.com/douglasyabuki/python_course/tree/master/lesson064) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson065](https://github.com/douglasyabuki/python_course/tree/master/lesson065) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson066](https://github.com/douglasyabuki/python_course/tree/master/lesson066) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson067](https://github.com/douglasyabuki/python_course/tree/master/lesson067) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson068](https://github.com/douglasyabuki/python_course/tree/master/lesson068) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson069](https://github.com/douglasyabuki/python_course/tree/master/lesson069) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson070](https://github.com/douglasyabuki/python_course/tree/master/lesson070) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson071](https://github.com/douglasyabuki/python_course/tree/master/lesson071) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson072](https://github.com/douglasyabuki/python_course/tree/master/lesson072) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson073](https://github.com/douglasyabuki/python_course/tree/master/lesson073) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson074](https://github.com/douglasyabuki/python_course/tree/master/lesson074) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson075](https://github.com/douglasyabuki/python_course/tree/master/lesson075) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson076](https://github.com/douglasyabuki/python_course/tree/master/lesson076) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson077](https://github.com/douglasyabuki/python_course/tree/master/lesson077) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson078](https://github.com/douglasyabuki/python_course/tree/master/lesson078) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson079](https://github.com/douglasyabuki/python_course/tree/master/lesson079) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson080](https://github.com/douglasyabuki/python_course/tree/master/lesson080) - No description available  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson061](https://github.com/douglasyabuki/python_course/tree/master/lesson061) - Exercise - First CPF Digit  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson062](https://github.com/douglasyabuki/python_course/tree/master/lesson062) - Exercise - Second CPF Digit  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson063](https://github.com/douglasyabuki/python_course/tree/master/lesson063) - Possible Issues on CPF Exercise  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson064](https://github.com/douglasyabuki/python_course/tree/master/lesson064) - Exercise - CPF Generator  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson065](https://github.com/douglasyabuki/python_course/tree/master/lesson065) - Functions Introduction  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson066](https://github.com/douglasyabuki/python_course/tree/master/lesson066) - Functions - Named & Unnamed Args  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson067](https://github.com/douglasyabuki/python_course/tree/master/lesson067) - Functions - Default Parameters Values + Nonetype & None  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson068](https://github.com/douglasyabuki/python_course/tree/master/lesson068) - Functions Scope  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson069](https://github.com/douglasyabuki/python_course/tree/master/lesson069) - Functions Global Scope  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson070](https://github.com/douglasyabuki/python_course/tree/master/lesson070) - Functions Values return  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson071](https://github.com/douglasyabuki/python_course/tree/master/lesson071) - *Args (for Unnamed Args Variables)  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson072](https://github.com/douglasyabuki/python_course/tree/master/lesson072) - Functions - Exercise  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson073](https://github.com/douglasyabuki/python_course/tree/master/lesson073) - Functions - High Order Functions  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson074](https://github.com/douglasyabuki/python_course/tree/master/lesson074) - Functions - Closure  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson075](https://github.com/douglasyabuki/python_course/tree/master/lesson075) - Functions - Exercise - Multiplier  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson076](https://github.com/douglasyabuki/python_course/tree/master/lesson076) - Type Dict  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson077](https://github.com/douglasyabuki/python_course/tree/master/lesson077) - Exercise - Question & Answer System  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson078](https://github.com/douglasyabuki/python_course/tree/master/lesson078) - Type Set  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson079](https://github.com/douglasyabuki/python_course/tree/master/lesson079) - Type Set - Example  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson080](https://github.com/douglasyabuki/python_course/tree/master/lesson080) - Functions - Exercise - First Duplicate Number  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson081](https://github.com/douglasyabuki/python_course/tree/master/lesson081) - No description available  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson082](https://github.com/douglasyabuki/python_course/tree/master/lesson082) - No description available  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson083](https://github.com/douglasyabuki/python_course/tree/master/lesson083) - No description available  
