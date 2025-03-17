@@ -43,26 +43,26 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson038](https://github.com/douglasyabuki/python_course/tree/master/lesson038) - While & While  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson039](https://github.com/douglasyabuki/python_course/tree/master/lesson039) - While - Exercise  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson040](https://github.com/douglasyabuki/python_course/tree/master/lesson040) - Calculator Exercise  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson041](https://github.com/douglasyabuki/python_course/tree/master/lesson041) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson042](https://github.com/douglasyabuki/python_course/tree/master/lesson042) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson043](https://github.com/douglasyabuki/python_course/tree/master/lesson043) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson044](https://github.com/douglasyabuki/python_course/tree/master/lesson044) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson045](https://github.com/douglasyabuki/python_course/tree/master/lesson045) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson046](https://github.com/douglasyabuki/python_course/tree/master/lesson046) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson047](https://github.com/douglasyabuki/python_course/tree/master/lesson047) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson048](https://github.com/douglasyabuki/python_course/tree/master/lesson048) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson049](https://github.com/douglasyabuki/python_course/tree/master/lesson049) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson050](https://github.com/douglasyabuki/python_course/tree/master/lesson050) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson051](https://github.com/douglasyabuki/python_course/tree/master/lesson051) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson052](https://github.com/douglasyabuki/python_course/tree/master/lesson052) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson053](https://github.com/douglasyabuki/python_course/tree/master/lesson053) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson054](https://github.com/douglasyabuki/python_course/tree/master/lesson054) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson055](https://github.com/douglasyabuki/python_course/tree/master/lesson055) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson056](https://github.com/douglasyabuki/python_course/tree/master/lesson056) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson057](https://github.com/douglasyabuki/python_course/tree/master/lesson057) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson058](https://github.com/douglasyabuki/python_course/tree/master/lesson058) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson059](https://github.com/douglasyabuki/python_course/tree/master/lesson059) - No description available  
-&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson060](https://github.com/douglasyabuki/python_course/tree/master/lesson060) - No description available  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson041](https://github.com/douglasyabuki/python_course/tree/master/lesson041) - While / Else  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson042](https://github.com/douglasyabuki/python_course/tree/master/lesson042) - While - Counting characters  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson043](https://github.com/douglasyabuki/python_course/tree/master/lesson043) - For & In Introduction  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson044](https://github.com/douglasyabuki/python_course/tree/master/lesson044) - For & Range  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson045](https://github.com/douglasyabuki/python_course/tree/master/lesson045) - Next, Iter, Iterable, Iterator  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson046](https://github.com/douglasyabuki/python_course/tree/master/lesson046) - For Resources  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson047](https://github.com/douglasyabuki/python_course/tree/master/lesson047) - Exercise - Secret Word Game  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson048](https://github.com/douglasyabuki/python_course/tree/master/lesson048) - Type List  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson049](https://github.com/douglasyabuki/python_course/tree/master/lesson049) - For in Type List  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson050](https://github.com/douglasyabuki/python_course/tree/master/lesson050) - Lists - Exercise  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson051](https://github.com/douglasyabuki/python_course/tree/master/lesson051) - Packing & Unpacking Introduction  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson052](https://github.com/douglasyabuki/python_course/tree/master/lesson052) - Type Tuple  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson053](https://github.com/douglasyabuki/python_course/tree/master/lesson053) - Enumerate  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson054](https://github.com/douglasyabuki/python_course/tree/master/lesson054) - Lists - Exercise - Shopping List  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson055](https://github.com/douglasyabuki/python_course/tree/master/lesson055) - Floating Point Imprecision  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson056](https://github.com/douglasyabuki/python_course/tree/master/lesson056) - String - Split, Join & Strip  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson057](https://github.com/douglasyabuki/python_course/tree/master/lesson057) - Nested Iterables  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson058](https://github.com/douglasyabuki/python_course/tree/master/lesson058) - Python Interpreter Details  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson059](https://github.com/douglasyabuki/python_course/tree/master/lesson059) - Unpacking in Methods & Functions calls  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson060](https://github.com/douglasyabuki/python_course/tree/master/lesson060) - Ternary Operator  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson061](https://github.com/douglasyabuki/python_course/tree/master/lesson061) - No description available  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson062](https://github.com/douglasyabuki/python_course/tree/master/lesson062) - No description available  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson063](https://github.com/douglasyabuki/python_course/tree/master/lesson063) - No description available  
