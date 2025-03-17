@@ -119,4 +119,5 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson114](https://github.com/douglasyabuki/python_course/tree/master/lesson114) - Recursive Functions & Recursions  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson115](https://github.com/douglasyabuki/python_course/tree/master/lesson115) - Virtual Environments - venv  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson116](https://github.com/douglasyabuki/python_course/tree/master/lesson116) - Removing, Renaming & Moving Files  
-&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson117](https://github.com/douglasyabuki/python_course/tree/master/lesson117) - Saving Data as JSON  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson117](https://github.com/douglasyabuki/python_course/tree/master/lesson117) - Saving Data as JSON  
+&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson118](https://github.com/douglasyabuki/python_course/tree/master/lesson118) - Functions - Mutable default parameters issues  
