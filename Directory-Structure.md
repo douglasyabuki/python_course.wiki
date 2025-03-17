@@ -107,4 +107,5 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson102](https://github.com/douglasyabuki/python_course/tree/master/lesson102) - Free Variables + Nonlocal (locals, globals)  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson103](https://github.com/douglasyabuki/python_course/tree/master/lesson103) - Decorators  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson104](https://github.com/douglasyabuki/python_course/tree/master/lesson104) - Decorators & Syntax Sugar (cleaner code)  
-&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson105](https://github.com/douglasyabuki/python_course/tree/master/lesson105) - Decorators with Parameters  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson105](https://github.com/douglasyabuki/python_course/tree/master/lesson105) - Decorators with Parameters  
+&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson106](https://github.com/douglasyabuki/python_course/tree/master/lesson106) - Decorators Application Order  
