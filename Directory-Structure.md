@@ -112,4 +112,10 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson107](https://github.com/douglasyabuki/python_course/tree/master/lesson107) - Exercise - Zipping Lists Together  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson108](https://github.com/douglasyabuki/python_course/tree/master/lesson108) - Itertools - Count (Endless iterator)  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson109](https://github.com/douglasyabuki/python_course/tree/master/lesson109) - Itertools - Combinations, Permutations & Product  
-&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson110](https://github.com/douglasyabuki/python_course/tree/master/lesson110) - Itertools - Groupby  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson110](https://github.com/douglasyabuki/python_course/tree/master/lesson110) - Itertools - Groupby  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson111](https://github.com/douglasyabuki/python_course/tree/master/lesson111) - Map, Partial, GeneratorType & Exhausting Iterators  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson112](https://github.com/douglasyabuki/python_course/tree/master/lesson112) - Filter - A functional filter  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson113](https://github.com/douglasyabuki/python_course/tree/master/lesson113) - Reduce - Reduces an iterable into a single value  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson114](https://github.com/douglasyabuki/python_course/tree/master/lesson114) - Recursive Functions & Recursions  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson115](https://github.com/douglasyabuki/python_course/tree/master/lesson115) - Virtual Environments - venv  
+&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson116](https://github.com/douglasyabuki/python_course/tree/master/lesson116) -   
