@@ -101,4 +101,5 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson096](https://github.com/douglasyabuki/python_course/tree/master/lesson096) - Modules - Import, from, as & *  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson097](https://github.com/douglasyabuki/python_course/tree/master/lesson097) - Modules - Modularization (custom modules & sys.path)  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson098](https://github.com/douglasyabuki/python_course/tree/master/lesson098) - Modules - Reloading modules, importlib & singleton  
-&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson099](https://github.com/douglasyabuki/python_course/tree/master/lesson099) - Modules - Avoiding Confusion  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson099](https://github.com/douglasyabuki/python_course/tree/master/lesson099) - Modules - Avoiding Confusion  
+&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson100](https://github.com/douglasyabuki/python_course/tree/master/lesson100) - Modules - 3 in 1 Exercise  
