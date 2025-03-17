@@ -110,4 +110,6 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson105](https://github.com/douglasyabuki/python_course/tree/master/lesson105) - Decorators with Parameters  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson106](https://github.com/douglasyabuki/python_course/tree/master/lesson106) - Decorators Application Order  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson107](https://github.com/douglasyabuki/python_course/tree/master/lesson107) - Exercise - Zipping Lists Together  
-&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson108](https://github.com/douglasyabuki/python_course/tree/master/lesson108) - Itertools - Count (Endless iterator)  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson108](https://github.com/douglasyabuki/python_course/tree/master/lesson108) - Itertools - Count (Endless iterator)  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson109](https://github.com/douglasyabuki/python_course/tree/master/lesson109) - Itertools - Combinations, Permutations & Product  
+&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson110](https://github.com/douglasyabuki/python_course/tree/master/lesson110) - Itertools - Groupby  
