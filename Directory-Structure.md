@@ -140,4 +140,5 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson135](https://github.com/douglasyabuki/python_course/tree/master/lesson135) - Relationships between Classes - Aggregation  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson136](https://github.com/douglasyabuki/python_course/tree/master/lesson136) - Relationships between Classes - Composition  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson137](https://github.com/douglasyabuki/python_course/tree/master/lesson137) - Classes - Exercise  
-&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson138](https://github.com/douglasyabuki/python_course/tree/master/lesson138) - Simple Inheritance  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson138](https://github.com/douglasyabuki/python_course/tree/master/lesson138) - Simple Inheritance  
+&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson139](https://github.com/douglasyabuki/python_course/tree/master/lesson139) - Super & Member overriding  
