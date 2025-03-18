@@ -133,4 +133,5 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson128](https://github.com/douglasyabuki/python_course/tree/master/lesson128) - Class Methods & Factories Methods  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson129](https://github.com/douglasyabuki/python_course/tree/master/lesson129) - Static Methods  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson130](https://github.com/douglasyabuki/python_course/tree/master/lesson130) - Method vs @classmethod vs @staticmethod  
-&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson131](https://github.com/douglasyabuki/python_course/tree/master/lesson131) - Getter Method  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson131](https://github.com/douglasyabuki/python_course/tree/master/lesson131) - Getter Method  
+&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson132](https://github.com/douglasyabuki/python_course/tree/master/lesson132) - Getter and Setter Methods  
