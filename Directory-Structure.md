@@ -136,4 +136,6 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson131](https://github.com/douglasyabuki/python_course/tree/master/lesson131) - Getter Method  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson132](https://github.com/douglasyabuki/python_course/tree/master/lesson132) - Getter and Setter Methods  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson133](https://github.com/douglasyabuki/python_course/tree/master/lesson133) - Encapsulation - Access Modifiers conventions  
-&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson134](https://github.com/douglasyabuki/python_course/tree/master/lesson134) - Relationships between Classes - Association, aggregation & composition  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson134](https://github.com/douglasyabuki/python_course/tree/master/lesson134) - Relationships between Classes - Association  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson135](https://github.com/douglasyabuki/python_course/tree/master/lesson135) - Relationships between Classes - Aggregation  
+&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson136](https://github.com/douglasyabuki/python_course/tree/master/lesson136) - Relationships between Classes - Composition  
