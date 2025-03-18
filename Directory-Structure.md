@@ -125,4 +125,6 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson120](https://github.com/douglasyabuki/python_course/tree/master/lesson120) - Classes - Introduction  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson121](https://github.com/douglasyabuki/python_course/tree/master/lesson121) - Classes - Methods  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson122](https://github.com/douglasyabuki/python_course/tree/master/lesson122) - Classes - Self  
-&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson123](https://github.com/douglasyabuki/python_course/tree/master/lesson123) - Class Scope & Method Scope  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson123](https://github.com/douglasyabuki/python_course/tree/master/lesson123) - Class Scope & Method Scope  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson124](https://github.com/douglasyabuki/python_course/tree/master/lesson124) - Keeping States inside Class  
+&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson125](https://github.com/douglasyabuki/python_course/tree/master/lesson125) - Class Attributes  
