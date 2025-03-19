@@ -144,4 +144,5 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson139](https://github.com/douglasyabuki/python_course/tree/master/lesson139) - Super & Member overriding  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson140](https://github.com/douglasyabuki/python_course/tree/master/lesson140) - Multiple Inheritance  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson141](https://github.com/douglasyabuki/python_course/tree/master/lesson141) - Mixins & Abstraction  
-&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson142](https://github.com/douglasyabuki/python_course/tree/master/lesson142) - Abstract Base Class  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson142](https://github.com/douglasyabuki/python_course/tree/master/lesson142) - Abstract Base Class  
+&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson143](https://github.com/douglasyabuki/python_course/tree/master/lesson143) - Abstract Method  
