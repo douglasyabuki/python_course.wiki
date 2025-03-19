@@ -148,4 +148,6 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson143](https://github.com/douglasyabuki/python_course/tree/master/lesson143) - Abstract Method  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson144](https://github.com/douglasyabuki/python_course/tree/master/lesson144) - Polymorphism  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson145](https://github.com/douglasyabuki/python_course/tree/master/lesson145) - Positional-Only Parameters (/) & Keyword-Only Arguments (*)  
-&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson146](https://github.com/douglasyabuki/python_course/tree/master/lesson146) - Raising Exceptions in OOP  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson146](https://github.com/douglasyabuki/python_course/tree/master/lesson146) - Raising Exceptions in OOP  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson147](https://github.com/douglasyabuki/python_course/tree/master/lesson147) - Dunder Methods  
+&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson148](https://github.com/douglasyabuki/python_course/tree/master/lesson148) - __new__ & __init__ in Python Classes  
