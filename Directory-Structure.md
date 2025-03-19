@@ -150,4 +150,5 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson145](https://github.com/douglasyabuki/python_course/tree/master/lesson145) - Positional-Only Parameters (/) & Keyword-Only Arguments (*)  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson146](https://github.com/douglasyabuki/python_course/tree/master/lesson146) - Raising Exceptions in OOP  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson147](https://github.com/douglasyabuki/python_course/tree/master/lesson147) - Dunder Methods  
-&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson148](https://github.com/douglasyabuki/python_course/tree/master/lesson148) - __new__ & __init__ in Python Classes  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson148](https://github.com/douglasyabuki/python_course/tree/master/lesson148) - __new__ & __init__ in Python Classes  
+&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson149](https://github.com/douglasyabuki/python_course/tree/master/lesson149) - Context Manager in Classes  
