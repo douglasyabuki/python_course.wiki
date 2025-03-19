@@ -153,4 +153,5 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson148](https://github.com/douglasyabuki/python_course/tree/master/lesson148) - __new__ & __init__ in Python Classes  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson149](https://github.com/douglasyabuki/python_course/tree/master/lesson149) - Context Manager in Classes  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson150](https://github.com/douglasyabuki/python_course/tree/master/lesson150) - Context Manager with Function  
-&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson151](https://github.com/douglasyabuki/python_course/tree/master/lesson151) - Decorator Functions & Decorators with Classes  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson151](https://github.com/douglasyabuki/python_course/tree/master/lesson151) - Decorator Functions & Decorators with Classes  
+&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson152](https://github.com/douglasyabuki/python_course/tree/master/lesson152) - Decorator Functions & Decorators with Methods  
