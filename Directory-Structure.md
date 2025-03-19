@@ -157,4 +157,5 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson152](https://github.com/douglasyabuki/python_course/tree/master/lesson152) - Decorator Functions & Decorators with Methods  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson153](https://github.com/douglasyabuki/python_course/tree/master/lesson153) - Special Method __call__  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson154](https://github.com/douglasyabuki/python_course/tree/master/lesson154) - Decorator Classes  
-&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson155](https://github.com/douglasyabuki/python_course/tree/master/lesson155) - Metaclasses  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson155](https://github.com/douglasyabuki/python_course/tree/master/lesson155) - Metaclasses  
+&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson156](https://github.com/douglasyabuki/python_course/tree/master/lesson156) - DocStrings in Classes (Documenting)  
