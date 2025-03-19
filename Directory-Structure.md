@@ -160,4 +160,5 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson155](https://github.com/douglasyabuki/python_course/tree/master/lesson155) - Metaclasses  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson156](https://github.com/douglasyabuki/python_course/tree/master/lesson156) - DocStrings in Classes (Documenting)  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson157](https://github.com/douglasyabuki/python_course/tree/master/lesson157) - Enum  
-&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson158](https://github.com/douglasyabuki/python_course/tree/master/lesson158) - Exercise - Bank Account  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson158](https://github.com/douglasyabuki/python_course/tree/master/lesson158) - Exercise - Bank Account  
+&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson159](https://github.com/douglasyabuki/python_course/tree/master/lesson159) - Dataclasses - Default values & Fields  
