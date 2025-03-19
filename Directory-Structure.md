@@ -162,4 +162,5 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson157](https://github.com/douglasyabuki/python_course/tree/master/lesson157) - Enum  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson158](https://github.com/douglasyabuki/python_course/tree/master/lesson158) - Exercise - Bank Account  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson159](https://github.com/douglasyabuki/python_course/tree/master/lesson159) - Dataclasses - Default values & Fields  
-&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson160](https://github.com/douglasyabuki/python_course/tree/master/lesson160) - Namedtuple - Immutable tuples  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson160](https://github.com/douglasyabuki/python_course/tree/master/lesson160) - Namedtuple - Immutable tuples  
+&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson161](https://github.com/douglasyabuki/python_course/tree/master/lesson161) - Creating your own list - Iterable, Iterator & Sequence  
