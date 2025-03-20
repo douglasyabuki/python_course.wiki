@@ -185,4 +185,5 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson180](https://github.com/douglasyabuki/python_course/tree/master/lesson180) - CSV Writer & DictWriter  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson181](https://github.com/douglasyabuki/python_course/tree/master/lesson181) - Random module  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson182](https://github.com/douglasyabuki/python_course/tree/master/lesson182) - Secrets module  
-&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson183](https://github.com/douglasyabuki/python_course/tree/master/lesson183) - String.template - Replacing variables in texts  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson183](https://github.com/douglasyabuki/python_course/tree/master/lesson183) - String.template - Replacing variables in texts  
+&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson184](https://github.com/douglasyabuki/python_course/tree/master/lesson184) - Environment Variables  
