@@ -182,4 +182,7 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson177](https://github.com/douglasyabuki/python_course/tree/master/lesson177) - JSON dumps & loads with files  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson178](https://github.com/douglasyabuki/python_course/tree/master/lesson178) - CSV Concepts  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson179](https://github.com/douglasyabuki/python_course/tree/master/lesson179) - CSV Reader & DictReader  
-&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson180](https://github.com/douglasyabuki/python_course/tree/master/lesson180) - CSV Writer & DictWriter  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson180](https://github.com/douglasyabuki/python_course/tree/master/lesson180) - CSV Writer & DictWriter  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson181](https://github.com/douglasyabuki/python_course/tree/master/lesson181) - Random module  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson182](https://github.com/douglasyabuki/python_course/tree/master/lesson182) - Secrets module  
+&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson183](https://github.com/douglasyabuki/python_course/tree/master/lesson183) - String.template - Replacing variables in texts  
