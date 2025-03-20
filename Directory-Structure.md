@@ -180,4 +180,6 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson175](https://github.com/douglasyabuki/python_course/tree/master/lesson175) - JSON Concepts  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson176](https://github.com/douglasyabuki/python_course/tree/master/lesson176) - JSON dumps & loads with strings  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson177](https://github.com/douglasyabuki/python_course/tree/master/lesson177) - JSON dumps & loads with files  
-&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson178](https://github.com/douglasyabuki/python_course/tree/master/lesson178) - CSV Concepts  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson178](https://github.com/douglasyabuki/python_course/tree/master/lesson178) - CSV Concepts  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson179](https://github.com/douglasyabuki/python_course/tree/master/lesson179) - CSV Reader & DictReader  
+&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson180](https://github.com/douglasyabuki/python_course/tree/master/lesson180) - CSV Writer & DictWriter  
