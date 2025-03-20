@@ -174,4 +174,10 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson169](https://github.com/douglasyabuki/python_course/tree/master/lesson169) - OS module - Path  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson170](https://github.com/douglasyabuki/python_course/tree/master/lesson170) - OS module - listdir  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson171](https://github.com/douglasyabuki/python_course/tree/master/lesson171) - OS module - walk  
-&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson172](https://github.com/douglasyabuki/python_course/tree/master/lesson172) - OS module - path.getsize & stat  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson172](https://github.com/douglasyabuki/python_course/tree/master/lesson172) - OS module - path.getsize & stat  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson173](https://github.com/douglasyabuki/python_course/tree/master/lesson173) - OS & shutil modules - Copying files from a folder to another  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson174](https://github.com/douglasyabuki/python_course/tree/master/lesson174) - OS & shutil modules - Delete, copy, move & rename  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson175](https://github.com/douglasyabuki/python_course/tree/master/lesson175) - JSON Concepts  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson176](https://github.com/douglasyabuki/python_course/tree/master/lesson176) - JSON dumps & loads with strings  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson177](https://github.com/douglasyabuki/python_course/tree/master/lesson177) - JSON dumps & loads with files  
+&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson178](https://github.com/douglasyabuki/python_course/tree/master/lesson178) - CSV Concepts  
