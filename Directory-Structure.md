@@ -186,4 +186,7 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson181](https://github.com/douglasyabuki/python_course/tree/master/lesson181) - Random module  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson182](https://github.com/douglasyabuki/python_course/tree/master/lesson182) - Secrets module  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson183](https://github.com/douglasyabuki/python_course/tree/master/lesson183) - String.template - Replacing variables in texts  
-&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson184](https://github.com/douglasyabuki/python_course/tree/master/lesson184) - Environment Variables  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson184](https://github.com/douglasyabuki/python_course/tree/master/lesson184) - Environment Variables  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson185](https://github.com/douglasyabuki/python_course/tree/master/lesson185) - Sending E-mails SMTP with Python  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson186](https://github.com/douglasyabuki/python_course/tree/master/lesson186) - Zipfile module - Compressing & Extracting files  
+&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson187](https://github.com/douglasyabuki/python_course/tree/master/lesson187) - Sys.argv - Running scripts with command-line args  
