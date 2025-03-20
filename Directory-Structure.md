@@ -163,4 +163,10 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson158](https://github.com/douglasyabuki/python_course/tree/master/lesson158) - Exercise - Bank Account  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson159](https://github.com/douglasyabuki/python_course/tree/master/lesson159) - Dataclasses - Default values & Fields  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson160](https://github.com/douglasyabuki/python_course/tree/master/lesson160) - Namedtuple - Immutable tuples  
-&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson161](https://github.com/douglasyabuki/python_course/tree/master/lesson161) - Creating your own list - Iterable, Iterator & Sequence  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson161](https://github.com/douglasyabuki/python_course/tree/master/lesson161) - Creating your own list - Iterable, Iterator & Sequence  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson162](https://github.com/douglasyabuki/python_course/tree/master/lesson162) - Creating dates with datetime module  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson163](https://github.com/douglasyabuki/python_course/tree/master/lesson163) - Calculating dates  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson164](https://github.com/douglasyabuki/python_course/tree/master/lesson164) - Formatting dates  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson165](https://github.com/douglasyabuki/python_course/tree/master/lesson165) - Dates - Exercise - Calculating loan dates  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson166](https://github.com/douglasyabuki/python_course/tree/master/lesson166) - Calendar module  
+&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson167](https://github.com/douglasyabuki/python_course/tree/master/lesson167) - Locale module  
