@@ -190,4 +190,5 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson185](https://github.com/douglasyabuki/python_course/tree/master/lesson185) - Sending E-mails SMTP with Python  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson186](https://github.com/douglasyabuki/python_course/tree/master/lesson186) - Zipfile module - Compressing & Extracting files  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson187](https://github.com/douglasyabuki/python_course/tree/master/lesson187) - Sys.argv - Running scripts with command-line args  
-&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson188](https://github.com/douglasyabuki/python_course/tree/master/lesson188) - Argparse module - complex arguments  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson188](https://github.com/douglasyabuki/python_course/tree/master/lesson188) - Argparse module - complex arguments  
+&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson189](https://github.com/douglasyabuki/python_course/tree/master/lesson189) - HTTP Protocol Basics  
