@@ -169,4 +169,9 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson164](https://github.com/douglasyabuki/python_course/tree/master/lesson164) - Formatting dates  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson165](https://github.com/douglasyabuki/python_course/tree/master/lesson165) - Dates - Exercise - Calculating loan dates  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson166](https://github.com/douglasyabuki/python_course/tree/master/lesson166) - Calendar module  
-&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson167](https://github.com/douglasyabuki/python_course/tree/master/lesson167) - Locale module  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson167](https://github.com/douglasyabuki/python_course/tree/master/lesson167) - Locale module  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson168](https://github.com/douglasyabuki/python_course/tree/master/lesson168) - OS (Operating System) module  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson169](https://github.com/douglasyabuki/python_course/tree/master/lesson169) - OS module - Path  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson170](https://github.com/douglasyabuki/python_course/tree/master/lesson170) - OS module - listdir  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson171](https://github.com/douglasyabuki/python_course/tree/master/lesson171) - OS module - walk  
+&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson172](https://github.com/douglasyabuki/python_course/tree/master/lesson172) - OS module - path.getsize & stat  
