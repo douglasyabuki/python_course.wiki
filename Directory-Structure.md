@@ -192,4 +192,7 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson187](https://github.com/douglasyabuki/python_course/tree/master/lesson187) - Sys.argv - Running scripts with command-line args  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson188](https://github.com/douglasyabuki/python_course/tree/master/lesson188) - Argparse module - complex arguments  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson189](https://github.com/douglasyabuki/python_course/tree/master/lesson189) - HTTP Protocol Basics  
-&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson190](https://github.com/douglasyabuki/python_course/tree/master/lesson190) - HTTP Server - Serving HTML & CSS through HTTP  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson190](https://github.com/douglasyabuki/python_course/tree/master/lesson190) - HTTP Server - Serving HTML & CSS through HTTP  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson191](https://github.com/douglasyabuki/python_course/tree/master/lesson191) - HTTP Request & Response  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson192](https://github.com/douglasyabuki/python_course/tree/master/lesson192) - Web Scraping  
+&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson193](https://github.com/douglasyabuki/python_course/tree/master/lesson193) - Selenium Automations  
