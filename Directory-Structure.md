@@ -196,4 +196,5 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson191](https://github.com/douglasyabuki/python_course/tree/master/lesson191) - HTTP Request & Response  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson192](https://github.com/douglasyabuki/python_course/tree/master/lesson192) - Web Scraping  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson193](https://github.com/douglasyabuki/python_course/tree/master/lesson193) - Selenium Automations  
-&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson194](https://github.com/douglasyabuki/python_course/tree/master/lesson194) - Subprocess - Running External Commands  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson194](https://github.com/douglasyabuki/python_course/tree/master/lesson194) - Subprocess - Running External Commands  
+&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson195](https://github.com/douglasyabuki/python_course/tree/master/lesson195) - Jupyter Notebook  
