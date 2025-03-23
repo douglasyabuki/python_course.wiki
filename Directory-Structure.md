@@ -209,4 +209,5 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson204](https://github.com/douglasyabuki/python_course/tree/master/lesson204) - PySide6 - QObject & QThread  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson205](https://github.com/douglasyabuki/python_course/tree/master/lesson205) - SQLite with Python  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson206](https://github.com/douglasyabuki/python_course/tree/master/lesson206) - PyMySQL - MySQL with Python + Docker Compose  
-&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson207](https://github.com/douglasyabuki/python_course/tree/master/lesson207) - Django - Basics  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson207](https://github.com/douglasyabuki/python_course/tree/master/lesson207) - Django - Basics  
+&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson208](https://github.com/douglasyabuki/python_course/tree/master/lesson208) - No description available  
