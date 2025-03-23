@@ -205,4 +205,5 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson200](https://github.com/douglasyabuki/python_course/tree/master/lesson200) - Pillow - Images resizing  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson201](https://github.com/douglasyabuki/python_course/tree/master/lesson201) - PySide6 - Core concepts  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson202](https://github.com/douglasyabuki/python_course/tree/master/lesson202) - PySide6 - Exercise - Calculator  
-&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson203](https://github.com/douglasyabuki/python_course/tree/master/lesson203) - Qt Designer - Creating & compiling UI file  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson203](https://github.com/douglasyabuki/python_course/tree/master/lesson203) - Qt Designer - Creating & compiling UI file  
+&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson204](https://github.com/douglasyabuki/python_course/tree/master/lesson204) - PySide6 - QObject & QThread  
