@@ -203,4 +203,5 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson198](https://github.com/douglasyabuki/python_course/tree/master/lesson198) - Deque - Working with LIFO & FIFO  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson199](https://github.com/douglasyabuki/python_course/tree/master/lesson199) - OpenPyXL - Handling XLSX & XLSM files  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson200](https://github.com/douglasyabuki/python_course/tree/master/lesson200) - Pillow - Images resizing  
-&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson201](https://github.com/douglasyabuki/python_course/tree/master/lesson201) - PySide6 - Core concepts  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson201](https://github.com/douglasyabuki/python_course/tree/master/lesson201) - PySide6 - Core concepts  
+&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson202](https://github.com/douglasyabuki/python_course/tree/master/lesson202) - PySide6 - Exercise - Calculator  
