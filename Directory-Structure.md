@@ -211,4 +211,5 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson206](https://github.com/douglasyabuki/python_course/tree/master/lesson206) - PyMySQL - MySQL with Python + Docker Compose  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson207](https://github.com/douglasyabuki/python_course/tree/master/lesson207) - Django - Basics  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson208](https://github.com/douglasyabuki/python_course/tree/master/lesson208) - Django - Address Book Project  
-&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson211](https://github.com/douglasyabuki/python_course/tree/master/lesson211) - Tests - TDD with Python  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson211](https://github.com/douglasyabuki/python_course/tree/master/lesson211) - Tests - TDD with Python  
+&nbsp;&nbsp;&nbsp;&nbsp; └── [lesson214](https://github.com/douglasyabuki/python_course/tree/master/lesson214) - Design Patterns  
