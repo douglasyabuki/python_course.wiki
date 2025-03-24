@@ -213,4 +213,5 @@ This page documents the structure of the project and the key concepts covered in
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson208](https://github.com/douglasyabuki/python_course/tree/master/lesson208) - Django - Address Book Project  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson211](https://github.com/douglasyabuki/python_course/tree/master/lesson211) - Tests - TDD with Python  
 &nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson212](https://github.com/douglasyabuki/python_course/tree/master/lesson212) - Type Annotations  
+&nbsp;&nbsp;&nbsp;&nbsp; ├── [lesson213](https://github.com/douglasyabuki/python_course/tree/master/lesson213) - Structural Pattern Matching  
 &nbsp;&nbsp;&nbsp;&nbsp; └── [lesson214](https://github.com/douglasyabuki/python_course/tree/master/lesson214) - Design Patterns  
